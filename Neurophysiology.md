@@ -1,9 +1,8 @@
-# Neurophysiology
 
-Much like the principles of electrical current, the fundamentals of neuronal communication are governed by Ohms law (V = IR). Despite difficulties in investigating physical systems in biology (biophysics) at the neuronal level, the fundamental principles of neuronal communication are characterized in much the same way as the electrical currents in the electronics we are familiar with. The major difference though, is that the neuronal circuitry is alive and adaptable. 
+Much like electrical currents driven by electrons, the fundamental principles of neuronal communication are governed by Ohms law (V = IR). Investigating physical systems in biology (biophysics) at the neuronal level rely on many of the fundamental principles of electrical currents in the electronics we are familiar with. The major difference though, is that the neuronal circuitry is alive and adaptable. 
 
 
-## So what do we mean by biophysical?
+### So what do we mean by biophysical?
 
 Simply put, combing principles of the biological and the physical sciences to characterize biological systems at any level. 
 
@@ -13,7 +12,7 @@ For example:
 
 Voltages dictate currents moving from point A to point B across resistance, but in this case instead of electrons through copper wire, currents are carried by ions in solution. Electrical signals are converted to chemical ones through release of neurotransmitter, and receptors respond to pass along signals that can alter the activity and fate of a neuron. Throughout all this, the cell employs a number of biophysical attributes that can act like resistors, capacitors, and transistors, giving the neuron its own unique biophysical characteristics.
 
-## Ways of investigating biophysical properties of neurons and neuronal systems.
+### Ways of investigating biophysical properties of neurons and neuronal systems.
 
 Observing human neurophysiology used to be as simple as a doctor hitting the patellar tendon of the knee to observe basic reflexes in the leg.
 
