@@ -1,25 +1,54 @@
-
-Much like electrical currents driven by electrons, the fundamental principles of neuronal communication are governed by Ohms law (V = IR). Investigating physical systems in biology (biophysics) at the neuronal level rely on many of the fundamental principles of electrical currents in the electronics we are familiar with. The major difference though, is that the neuronal circuitry is alive and adaptable. 
-
+Much like electrical currents driven by electrons, the fundamental
+principles of neuronal communication are governed by Ohms law (V = IR).
+Investigating physical systems in biology (biophysics) at the neuronal
+level relies on many of the fundamental principles of electrical
+currents that are taken advantage of in the electronics we are familiar
+with. The major difference though, is that the neuronal circuitry is
+alive and adaptable.
 
 ### So what do we mean by biophysical?
 
-Simply put, combing principles of the biological and the physical sciences to characterize biological systems at any level. 
+Simply put, combing principles of the biological and the physical
+sciences to characterize biological systems at any level.
 
 For example:
 
-> The biology of a cell membrane that is comprised of long chain fatty acids and a polar head is an exceptionally effective insulator against charged particles passing between the intracellular and extracellular space. A neuron expending energy can take advantage of this and manipulate the ratio of positive to negative ions inside of its cellular environment, generating a volage potential that it can then utilize.  
+> The biological properties of cell membranes, comprised of long chain
+> fatty acids and a polar head, form an exceptionally effective
+> insulator against charged particles passing between the intracellular
+> and extracellular space. A neuron expending energy can take advantage
+> of this selectively permeable membrane, and manipulate the ratio of
+> positive to negative ions inside of its cellular environment,
+> generating a volage potential that it can then utilize.
 
-Voltages dictate currents moving from point A to point B across resistance, but in this case instead of electrons through copper wire, currents are carried by ions in solution. Electrical signals are converted to chemical ones through release of neurotransmitter, and receptors respond to pass along signals that can alter the activity and fate of a neuron. Throughout all this, the cell employs a number of biophysical attributes that can act like resistors, capacitors, and transistors, giving the neuron its own unique biophysical characteristics.
+Voltages dictate currents moving from point A to point B across
+resistance, but in this case instead of electrons through copper wire,
+currents are carried by ions in solution. Electrical signals are
+converted to chemical ones through release of neurotransmitter, and
+receptors respond to pass along signals that can alter the activity and
+fate of a neuron. Throughout all this, the cell employs a number of
+biophysical attributes, utilizing membrane embedded proteins to act as
+resistors, capacitors, and transistors, giving the neuron its own unique
+biophysical characteristics.
 
 ### Ways of investigating biophysical properties of neurons and neuronal systems.
 
-Observing human neurophysiology used to be as simple as a doctor hitting the patellar tendon of the knee to observe basic reflexes in the leg.
+Observing human neurophysiology used to be as simple as a doctor hitting
+the patellar tendon of the knee to observe basic reflexes in the leg.
 
-Ultimately, the goal is to understand how neurons and neuronal systems work in humans, but obvious difficulties can limit the ability to investigate neurons in humans at the single cell level or within intact biological networks. Therefore, model systems are employed to undersand the basic principles of neuronal communication, neurons in disease states, and the brain in general. This helps us build our understanding of neuroscience, by developing theories that can be tested and applied to the human condition. These practices in the past are what allow us to now utilize methods observing human brain brain activity using methods such as EEG, with the ultimate goal of decoding that information.
+Ultimately, the goal is to understand how neurons and neuronal systems
+work in humans, but obvious difficulties can limit the ability to
+investigate neurons in humans at the single cell level or within intact
+biological networks. Therefore, model systems are employed to undersand
+the basic principles of neuronal communication, neurons in disease
+states, and the brain in general. This helps us build our understanding
+of neuroscience, by developing theories that can be tested and applied
+to the human condition. These practices in the past are what allow us to
+now utilize methods observing human brain brain activity using methods
+such as EEG, with the ultimate goal of decoding that information.
 
-First we need to imagine all the different ways that we would want to look at neuronal systems.
-
+First we need to imagine all the different ways that we would want to
+look at neuronal systems.
 
 <!---
 either through wire or solution. The signal this current carries can be modulated by passing it across certain type resistance
@@ -60,5 +89,3 @@ This package is currently geared towards field long-term depression (LTD) experi
 Using the nphys packages while running an experiment is simple   
 
 --->
-
-
